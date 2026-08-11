@@ -30,7 +30,7 @@ I aspire to become a **Software Engineer** who builds impactful, user-friendly, 
 ## 🔥 GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Soumen003&theme=tokyonight" />
 </p>
 
 ---
@@ -54,7 +54,7 @@ I aspire to become a **Software Engineer** who builds impactful, user-friendly, 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Soumen003&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 <h3 align="center">⭐ Code • Learn • Build • Repeat ⭐</h3>
