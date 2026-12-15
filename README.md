@@ -100,16 +100,6 @@ I aspire to become a **Software Engineer** who builds impactful, user-friendly, 
   <img src="https://streak-stats.demolab.com/?user=Soumen003&theme=dark&hide_border=false" alt="GitHub Streak" />
 </p>
 
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Soumen003&theme=tokyo-night" alt="Contribution Graph" />
-</p>
-
----
-
 ### ✍️ Random Dev Quote
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
